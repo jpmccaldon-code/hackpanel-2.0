@@ -1,7 +1,7 @@
 package com.hackpanel;
 
 import net.minecraft.client.MinecraftClient;
-import net.minecraft.util.Direction;
+import net.minecraft.util.math.Direction;
 import net.minecraft.util.math.BlockPos;
 
 import java.util.ArrayDeque;
